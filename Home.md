@@ -4,8 +4,6 @@
 
 # Trapdoor-0.9.30-1.16.4
 
-## 目录
-
 [1.简介](https://github.com/hhhxiao/TrapDoor/wiki/1.-%E7%AE%80%E4%BB%8B)
 
 [2. 如何使用](https://github.com/hhhxiao/TrapDoor/wiki/2.-%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8)
