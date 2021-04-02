@@ -1,6 +1,6 @@
-**[中文wiki](https://github.com/hhhxiao/TrapDoor/wiki/Home)**
-<br>
-[English wiki](https://github.com/hhhxiao/TrapDoor/wiki/Home-en-US)
+### **[中文wiki](https://github.com/hhhxiao/TrapDoor/wiki/home)**
+
+### [English wiki](https://github.com/hhhxiao/TrapDoor/wiki/Home-en-US)
 
 ---
 [1. 简介](https://github.com/hhhxiao/TrapDoor/wiki/1.-%E7%AE%80%E4%BB%8B)
@@ -14,3 +14,4 @@
 [5. 开发](https://github.com/hhhxiao/TrapDoor/wiki/5.-%E5%BC%80%E5%8F%91)
 
 [6. Q&A](https://github.com/hhhxiao/TrapDoor/wiki/6.-Q&A)
+
