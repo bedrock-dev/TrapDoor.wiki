@@ -1,8 +1,8 @@
 
 
 
+# Trapdoor English wiki
 
-# Trapdoor-0.9.30-1.16.4
 
 [1.Introduction](https://github.com/hhhxiao/TrapDoor/wiki/1.-%E7%AE%80%E4%BB%8B)
 

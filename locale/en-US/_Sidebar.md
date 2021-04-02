@@ -1,4 +1,5 @@
-[中文wiki](https://github.com/hhhxiao/TrapDoor/Home)
+[中文wiki](https://github.com/hhhxiao/TrapDoor/wiki/home)
+<br>
 **[English wiki](https://github.com/hhhxiao/TrapDoor/wiki/Home-en-US)**
 
 ---
