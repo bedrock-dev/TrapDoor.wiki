@@ -1,6 +1,6 @@
 
 
-c
+#新的wiki在 [新的Trapdoor wiki](https://hhhxiao.github.io/TrapDoor/)
 
 # Trapdoor 中文wiki
 
