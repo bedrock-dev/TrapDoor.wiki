@@ -1,6 +1,6 @@
 
 
-
+# new wiki is avaliable here: [https://hhhxiao.github.io/TrapDoor/en/](https://hhhxiao.github.io/TrapDoor/en/)
 # Trapdoor English wiki
 
 
